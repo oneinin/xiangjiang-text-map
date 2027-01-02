@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>湘江文字地图 · 沿街读城 0.35</title><style>*{box-sizing:border-box}body{--paper:#f6f3e9;--panel:#fffdf6;--ink:#193c3a;--dim:#6e766e;--line:#dfddcf;--red:#af3922;margin:0;color:var(--ink);background:var(--paper);font:14px "Microsoft YaHei",sans-serif;overflow:hidden}body.night{--panel:#112530;--paper:#0a1924;--ink:#edead9;--line:#2e454f;--dim:#97b5bd;--red:#ffac77}header,footer,.row,#bar,nav,.brand,.spread,#legend{display:flex;align-items:center;gap:8px}header,footer,.spread{justify-content:space-between}header,aside,#rail,#bar,dialog{background:var(--panel)}header{height:76px;padding:0 24px;border-bottom:1px solid var(--line)}button,select,input,dialog{font:inherit;color:inherit;background:transparent;border:0}button,select{padding:8px 11px;cursor:pointer;border-radius:3px;font-size:13px}button:hover,select:hover,.on{color:var(--red);background:color-mix(in srgb,var(--red) 8%,transparent)}select,option,dialog{background:var(--panel)}select,.outline{border:1px solid var(--line)}.solid{background:var(--ink);color:var(--panel)}.brand{font:bold 23px SimSun;letter-spacing:3px;text-align:left;gap:12px;padding:0}.brand b{background:#b73420;color:#fff;padding:5px;outline:1px solid white;outline-offset:-3px;transform:rotate(-5deg);font:31px KaiTi;letter-spacing:0}small{display:block;font:10px Georgia;letter-spacing:1.55px;margin-top:4px}nav button{height:76px;padding:0 22px;font-weight:bold;font-size:15px;letter-spacing:1px}nav .on{background:none;border-bottom:3px solid}
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>湘江文字地图 · 沿街读城 0.38</title><style>*{box-sizing:border-box}body{--paper:#f6f3e9;--panel:#fffdf6;--ink:#193c3a;--dim:#6e766e;--line:#dfddcf;--red:#af3922;margin:0;color:var(--ink);background:var(--paper);font:14px "Microsoft YaHei",sans-serif;overflow:hidden}body.night{--panel:#112530;--paper:#0a1924;--ink:#edead9;--line:#2e454f;--dim:#97b5bd;--red:#ffac77}header,footer,.row,#bar,nav,.brand,.spread,#legend{display:flex;align-items:center;gap:8px}header,footer,.spread{justify-content:space-between}header,aside,#rail,#bar,dialog{background:var(--panel)}header{height:76px;padding:0 24px;border-bottom:1px solid var(--line)}button,select,input,dialog{font:inherit;color:inherit;background:transparent;border:0}button,select{padding:8px 11px;cursor:pointer;border-radius:3px;font-size:13px}button:hover,select:hover,.on{color:var(--red);background:color-mix(in srgb,var(--red) 8%,transparent)}select,option,dialog{background:var(--panel)}select,.outline{border:1px solid var(--line)}.solid{background:var(--ink);color:var(--panel)}.brand{font:bold 23px SimSun;letter-spacing:3px;text-align:left;gap:12px;padding:0}.brand b{background:#b73420;color:#fff;padding:5px;outline:1px solid white;outline-offset:-3px;transform:rotate(-5deg);font:31px KaiTi;letter-spacing:0}small{display:block;font:10px Georgia;letter-spacing:1.55px;margin-top:4px}nav button{height:76px;padding:0 22px;font-weight:bold;font-size:15px;letter-spacing:1px}nav .on{background:none;border-bottom:3px solid}
 main{display:grid;height:calc(100vh - 104px);grid-template-columns:1fr clamp(340px,26vw,448px)}#left,aside{display:flex;flex-direction:column;min-width:0;min-height:0}aside{border-left:1px solid var(--line)}#bar,.cap{min-height:60px;padding:10px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}#bar > select:first-child{font:bold 17px SimSun}#bar .row{margin-left:auto}.cap strong{font: bold 19px SimSun;letter-spacing:3px}.cap span{margin-left:auto;color:var(--dim);font:14px Georgia}article{padding:18px 24px;overflow:auto}h1,h2{font:bold 25px/1.4 SimSun;margin:12px 0;overflow-wrap:anywhere}h2{font-size:20px}h3{font-size:14px;margin:20px 0 10px}p,.hint,footer,#status,#legend,#scale{font-size:12px;color:var(--dim);line-height:1.8;overflow-wrap:anywhere}em{font:normal 13px "Microsoft YaHei";color:var(--red)}.pic{display:block;width:100%;height:clamp(110px,17vh,220px);object-fit:contain;background:var(--paper);cursor:zoom-in;margin:13px 0}.scene{height:auto;max-height:300px}dl{display:grid;grid-template-columns:90px auto;gap:8px;margin:14px 0;font-size:13px;line-height:1.6}dt{color:var(--dim)}dd{margin:0;overflow-wrap:anywhere}hr{border:none;border-top:1px solid var(--line);margin:16px 0}article select{max-width:100%}.full{width:100%;text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}.number{font:38px Georgia,SimSun;color:var(--red);margin:12px 0}.axis{position:relative;width:145px;height:145px;margin:23px auto 36px;background:linear-gradient(90deg,transparent 49.5%,var(--line) 50%,transparent 51%),linear-gradient(transparent 49.5%,var(--line) 50%,transparent 51%);border:1px solid var(--line)}.axis i{position:absolute;width:11px;height:11px;background:var(--red);border-radius:50%;transform:translate(-50%,50%)}.axis span{position:absolute;white-space:nowrap;font-size:11px}
 #stage{position:relative;flex:1;overflow:hidden}canvas{position:absolute;width:100%;height:100%;cursor:grab;touch-action:none}#stage>div{position:absolute}#tools{right:20px;top:100px;display:grid;background:var(--panel);box-shadow:0 3px 14px #14242617}#tools button{font:20px Arial;border:1px solid var(--line)}#compass{right:29px;top:22px;text-align:center;font:bold 18px Georgia}#legend{bottom:16px;left:18px;background:var(--panel);padding:9px 13px;max-width:76%;flex-wrap:wrap;gap:3px 12px;box-shadow:0 3px 15px #192b3110}#legend span{white-space:nowrap}#scale{right:22px;bottom:20px;border-bottom:2px solid;text-align:center}#status{left:18px;top:15px;background:var(--panel);padding:4px 9px}#rail{border-top:1px solid var(--line);padding:9px 18px}#rail .row{gap:4px}#strip{display:flex;overflow:auto;gap:6px;margin-top:7px;scrollbar-width:thin}#strip button{min-width:115px;max-width:115px;padding:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}#strip img{height:58px;width:100%;object-fit:cover;display:block;margin-bottom:4px}#strip .on{box-shadow:inset 0 0 0 2px}input{accent-color:var(--red);width:100%}.track{position:relative;flex:1;margin:0 14px}.track b{position:absolute;transform:translate(-50%,-9px) scaleX(-1);pointer-events:none;color:var(--red)}footer{padding:0 22px;height:28px;font-size:11px;border-top:1px solid var(--line)}a{color:inherit}dialog{width:640px;max-height:88vh;padding:20px 28px 32px;box-shadow:0 20px 90px #0003}dialog:has(.large){width:90vw}.large{width:100%;max-height:69vh;object-fit:contain}dialog::backdrop{background:#06191db0}.close{float:right;font-size:22px}dialog input{padding:18px;border:1px dashed var(--dim);margin:14px 0}#body{line-height:1.9}button:disabled{opacity:.4;cursor:default}
 
@@ -1218,5 +1218,132 @@ function applyBatch(reset){
  rows=reset?prepare(original):pending;local=!reset;pending=null;$('dialog').close()
  enter(routes.findIndex(rr=>rr.includes(rows[0].r)))
 }
-</script></body></html>
+</script><style>
+#entry{display:block;background:#010101;color:white;overflow:hidden;touch-action:pan-y;user-select:none;cursor:pointer;font:900 4.4vw/1.04 "Source Han Sans CN","Microsoft YaHei",sans-serif}
+#entry>.intro,#entry>#landing{display:none}
+#entry .wall,#entry canvas,#entry .wall:after{position:absolute;inset:0;width:100%;height:100%}
+#entry .wall{overflow:hidden;z-index:2}#entry>b{z-index:3}#entry canvas{object-fit:cover}#entry:before{position:absolute;inset:0;z-index:1;pointer-events:none;content:"";background:radial-gradient(ellipse 51% 55%,transparent 44%,#0003 70%,#000d 94%,black),repeating-linear-gradient(90deg,#0002 0 1px,transparent 1px 3px),repeating-linear-gradient(#0002 0 1px,transparent 1px 3px)}
+#entry b,#entry strong,#entry button{position:absolute;z-index:2;color:white;text-shadow:0 2px 14px #000,0 0 28px #000;font-weight:900}
+#entry b{left:1.6%;top:2%;font-size:5vw}
+#entry small{display:block;font-size:1.75vw;line-height:1.7}
+#entry strong{font-family:Arial,sans-serif;right:1.5%;text-align:right;top:1.6%;letter-spacing:-.035em}
+#entry strong.lat{top:auto;bottom:3%}
+#entry b.place{top:auto;bottom:3%;font-size:6.6vw}
+#entry button{border:none;background:none;top:50%;transform:translateY(-50%);padding:1vw;font:400 3vw Arial;cursor:pointer}
+#entry button{z-index:4}#entry button{z-index:4}#entry .next{right:0}
+#entry .go{top:auto;bottom:4%;left:50%;transform:translateX(-50%);background:white;color:black;text-shadow:none;font:900 max(15px,1.5vw) sans-serif;border-radius:5em;padding:.45em 1.1em;white-space:nowrap}
+#entry .go:hover{background:#eee}
+@media(max-aspect-ratio:1/1){#entry b{font-size:9vw}#entry b.place{bottom:16%;font-size:10vw}#entry small{font-size:3.5vw}#entry strong.lat{bottom:4%}#entry .go{left:5%;transform:none}#entry button{font-size:8vw}}
+</style>
+<script>
+(()=>{
+const root=document.querySelector('#entry'),labels=['北辰三角洲','潮宗街','油脂厂·1936'],sub=['北辰荟 · 紫凤路','寿星街—连升街 · 潮宗街—三贵街','油脂厂一 · 油脂厂二']
+let active=1,start=null,dx=0,busy=false
+const panels=routes.map((rr,i)=>{
+ const data=rows.filter(x=>rr.includes(x.r)),range=(k,d)=>{let v=data.map(x=>x.xy[k]);return Math.min(...v).toFixed(4)+'–<br>'+Math.max(...v).toFixed(4)+'°'+d}
+ const el=document.createElement('div')
+ el.className='wall'
+ el.innerHTML='<canvas></canvas><strong>'+range(0,'E')+'</strong><strong class="lat">'+range(1,'N')+'</strong><b class="place"><small>'+sub[i]+'</small>'+labels[i]+'</b>'
+ root.append(el)
+ const cv=el.firstChild
+ Promise.all(data.map(async x=>{const im=new Image();im.src=x.url('C');try{await im.decode();return im}catch{return null}})).then(list=>{
+ const pics=list.filter(Boolean);cv.dataset.count=pics.length;if(!pics.length)return
+ const buf=document.createElement('canvas'),g=buf.getContext('2d')
+ buf.width=cv.width=2160;buf.height=cv.height=1200
+ g.fillStyle='#dfdcd2';g.fillRect(0,0,2160,1200)
+ let n=0
+ for(let y=0;y<1200;y+=100){
+ for(let x=-((y/100*59)%155);x<2160;){
+ const im=pics[n++%pics.length],w=Math.max(65,Math.min(440,92*im.width/im.height)),scale=Math.max(w/im.width,92/im.height),sw=w/scale,sh=92/scale
+ g.drawImage(im,(im.width-sw)/2,(im.height-sh)/2,sw,sh,x,y+4,w,92);x+=w+8
+ }}
+ cv.hidden=true;createImageBitmap(buf).then(pic=>{cv.source=pic;ready()})
+ })
+ return el
+})
+root.insertAdjacentHTML('beforeend','<b>字造长沙<small>湘江2035</small></b><button class="go">进入街区 ↗</button>')
+
+const screen=document.createElement('canvas')
+screen.width=1620;screen.height=900
+screen.style.pointerEvents='none'
+root.prepend(screen)
+const ctx=screen.getContext('2d'),W=screen.width,H=screen.height
+let curve=0,loaded=0,lock=0,previous=null,peak=0,sign=0,downY=0
+function draw(offset){
+ ctx.clearRect(0,0,W,H)
+ for(let x=0;x<W;x+=2){
+ const u=(x+1)*2/W-1
+ const q=(1+u+curve*(Math.asin(u*.96)/Math.asin(.96)-u))/2-offset
+ const page=Math.floor(q),buf=panels[(active+page+6)%3].firstChild.source
+ if(!buf)continue
+ const h=H*(1-curve*.4*(1-Math.sqrt(1-u*u)))
+ const width=2160*2/W*(1+curve*(.96/Math.asin(.96)/Math.sqrt(1-.96*.96*u*u)-1))
+ ctx.drawImage(buf,Math.min(2160-width,Math.max(0,(q-page)*2160-width/2)),0,width,1200,x,(H-h)/2,2,h)
+ }
+}
+function labelsAt(offset){
+ panels.forEach((el,i)=>{
+ const p=(i-active+4)%3-1
+ el.style.visibility=p?'hidden':'visible'
+ el.style.opacity=1-Math.min(1,Math.abs(offset)*2)
+ el.setAttribute('aria-hidden',p!==0)
+ })
+}
+labelsAt(0)
+function ready(){
+ if(++loaded!==3)return
+ const begin=performance.now()
+ function frame(t){
+ const a=Math.min(1,Math.max(0,(t-begin-260)/1250))
+ curve=a*a*(3-2*a)
+ if(!busy)draw(0)
+ if(a<1)requestAnimationFrame(frame)
+ }
+ requestAnimationFrame(frame)
+}
+function move(dir){
+ if(busy||loaded!==3)return
+ busy=true;previous=null
+ const begin=performance.now()
+ function frame(t){
+ const a=Math.max(0,Math.min(1,(t-begin)/620)),v=a*a*(3-2*a)
+ draw(-dir*v)
+ if(a<.5)labelsAt(v)
+ else{
+ const old=active;active=(active+dir+3)%3;labelsAt(1-v);active=old
+ }
+ if(a<1)requestAnimationFrame(frame)
+ else{active=(active+dir+3)%3;busy=false;lock=t+240;previous=null;labelsAt(0)}
+ }
+ requestAnimationFrame(frame)
+}
+function openArea(){if(!busy)enter(active)}
+root.querySelector('.go').onclick=openArea
+root.onpointerdown=e=>{
+ if(busy||e.target.closest('button')||!e.isPrimary||e.button)return
+ start=e.clientX;downY=e.clientY;previous=null;root.setPointerCapture(e.pointerId)
+}
+root.onpointerup=e=>{
+ if(start===null||!e.isPrimary)return
+ const delta=e.clientX-start,y=Math.abs(e.clientY-downY);start=null
+ if(Math.abs(delta)<7&&y<7)openArea()
+ else if(Math.abs(delta)>Math.max(y*1.4,Math.min(80,root.clientWidth*.12)))move(-Math.sign(delta))
+}
+root.onpointercancel=()=>{start=null;previous=null}
+root.onpointerleave=()=>{previous=null}
+root.onpointermove=e=>{
+ if(e.pointerType!=='mouse'||e.buttons||start!==null)return
+ const t=performance.now(),x=e.clientX,y=e.clientY
+ if(busy||t<lock||y>root.clientHeight*.82){previous=null;return}
+ if(!previous||t-previous.time>200||t-previous.begin>600||Math.abs(y-previous.y)>65){
+ previous={x,y,time:t,begin:t};return
+ }
+ previous.time=t
+ const d=x-previous.x
+ if(Math.abs(d)>Math.min(170,Math.max(85,root.clientWidth*.105))&&Math.abs(d)>Math.abs(y-previous.y)*1.7)move(-Math.sign(d))
+}
+window.addEventListener('keydown',e=>{if(!root.offsetWidth||e.target.closest('button'))return;if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1);if(e.key==='Enter')openArea()})
+})()
+</script>
+</body></html>
 
